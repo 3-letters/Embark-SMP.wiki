@@ -12,11 +12,11 @@ Everytime you cast a rune, you have a 5% chance of not consuming any MP.
 Your MP regenerates 33% faster while riding on a llama.
 
 ## Echos:
-Meditate (MP 1) - 5❂
+* Meditate (MP 1) - 5❂
 Causes the user to fall into a deep meditative state where MP and health regenerate faster.
-Flashback (MP 4) - 16❂
+* Flashback (MP 4) - 16❂
 After 5 seconds, teleport to where you casted the rune. Your health is also reset to the amount at time of casting.
-Memory Field (MP 5) - 50❂
+* Memory Field (MP 5) - 50❂
 Generates a circle with a diameter of 16 blocks. All players within the circle regenerate MP 50% faster.
-Reverberating Screech (MP 5) - 50❂
+* Reverberating Screech (MP 5) - 50❂
 Fires a hypersonic blast that reflects off of walls. Deals more damage to armored entities.
