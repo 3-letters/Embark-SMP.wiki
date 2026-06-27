@@ -18,7 +18,7 @@
 **Name the Guild** - +10❂ +20✭ 
 
 
-# Community Infrastructure:
+# Community Infrastructure
 
 **Build a Path** - +5❂ +10✭ ♾
 
