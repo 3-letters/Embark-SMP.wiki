@@ -7,7 +7,9 @@
 **⚇** - 1 claim per person
 
 
-# Contests
+# Jobs:
+
+## Contests
 
 **Base Contest** - +10❂ +20✭ 
 
@@ -59,4 +61,26 @@
 **Build a Crop Farm** - +24❂ +48✭ ☼
 
 **Build a Tavern** - +24❂ +48✭ ☼
+
+## Guild Infrastructure:
+
+Rebuild the Lobby - +69❂ +138✭ ☼
+
+Rebuild the Reverie - +69❂ +138✭ ☼
+
+Rebuild the Library - +69❂ +138✭ ☼
+
+Rebuild the Blacksmith - +69❂ +138✭ ☼
+
+Rebuild the Messhall- +69❂ +138✭ ☼
+
+Rebuild the Guildmaster Rooms - +69❂ +138✭ ☼
+
+Rebuild the Map Room - +69❂ +138✭ ☼
+
+Rebuild the Meeting Hall - +69❂ +138✭ ☼
+
+Rebuild the Stables - +69❂ +138✭ ☼
+
+Rebuild the Bonfire - +69❂ +138✭ ☼
 
