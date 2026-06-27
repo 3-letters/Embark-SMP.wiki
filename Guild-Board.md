@@ -18,7 +18,7 @@
 **Name the Guild** - +10❂ +20✭ 
 
 
-# Jobs:
+# Jobs
 
 ## Community Infrastructure
 
@@ -85,7 +85,7 @@
 **Rebuild the Bonfire** - +69❂ +138✭ ☼
 
 
-## Personal Projects:
+## Personal Projects
 
 **Build a Starter Base** - +5❂ +10✭ ⚇
 
@@ -96,4 +96,4 @@
 **Build a Puzzle Challenge** - +20❂ +40✭ ♾
 
 
-## Player Challenges:
+## Player Challenges
