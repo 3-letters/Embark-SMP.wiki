@@ -48,3 +48,31 @@ Causes the user to spin in circles drilling downwards. The effect lasts for 4 se
 * Excavator (MP 5) - 40❂
 When mining with a pickaxe, a 3x3 plane of blocks around the mined block also breaks.
 
+***
+
+# Path of the **Elementalist**
+<img width="623" height="724" alt="image9" src="https://github.com/user-attachments/assets/7bdc5be3-f43e-4840-a235-7d06844d5874" />
+
+## Passives
+* Takeoff - 30❂
+Gives an extra boost of wind when opening elytra.
+
+## Echos
+* Torrent (MP 1) - 2❂
+Shoots a short-range beam of water, dealing damage and extinguishing fire.
+* Sleet (MP 2) - 6❂
+Shoots a short-range beam of ice, dealing damage, applying slowness III and freezing water.
+* Gust (MP 2) - 8❂
+A violent burst of wind that pushes you backward and enemies forward.
+* Wall (MP 2) - 8❂
+A solid wall that erupts out of the ground 2 blocks in front of you.
+* Fireball (MP 2) - 8❂
+Shoots an explosive and dangerous fireball.
+* Lightning Burst (MP 3) - 12❂
+Shoots an arc of lightning dealing damage. Deals more damage to armored entities.
+* Solid Cloud (MP 3) - 18❂
+Places a solid 3x3 platform under your feet.
+* Seismic Pulse (MP 6) - 18❂
+Launches all entities within 8 blocks upwards. The launch height is proportional to your fall speed.
+* Radiant Light (MP 6) - 36❂
+Shoots a righteous beam of light doing massive damage and reflecting off of walls. The damage doubles against undead creatures. 
