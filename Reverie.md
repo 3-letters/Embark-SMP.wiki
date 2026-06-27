@@ -4,16 +4,16 @@
 <img width="623" height="726" alt="image10" src="https://github.com/user-attachments/assets/2585c5ab-c769-4b8e-aef0-66ce45df1db7" />
 
 ## Passives
-* Eidetic (I-V) - 15❂ (Each level doubles)
+* **Eidetic** (I-V) - 15❂ (Each level doubles)
 Grants an additional Memory Point.
 
-* Quick Think (I-III) - 4❂ (Each level doubles)
+* **Quick Think** (I-III) - 4❂ (Each level doubles)
 MP regenerates 1 second faster (+1 per level).
 
-* Critical Cast - 20❂
+* **Critical Cast** - 20❂
 Everytime you cast a rune, you have a 5% chance of not consuming any MP.
 
-* Llama Brain  - 24❂
+* **Llama Brain**  - 24❂
 Your MP regenerates 33% faster while riding on a llama.
 
 ## Echos
