@@ -2,7 +2,7 @@
 
 ***
 
-∞ - infinite claims
+∞ - Infinite claims
 
 ☼ - 1 claim per world
 
@@ -24,9 +24,9 @@
 
 ## Community Infrastructure
 
-**Build a Path** - +5❂ +10✭ ♾
+∞ **Build a Path** - +5❂ +10✭ 
 
-**Build a Road** - +10❂ +20✭ ♾
+∞ **Build a Road** - +10❂ +20✭ 
 
 **Mob Proof Spawn** - +69❂ +138✭ ☼
 
