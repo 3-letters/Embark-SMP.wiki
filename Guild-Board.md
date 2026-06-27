@@ -7,8 +7,6 @@
 **⚇** - 1 claim per person
 
 
-# Jobs:
-
 ## Contests
 
 **Base Contest** - +10❂ +20✭ 
@@ -20,7 +18,9 @@
 **Name the Guild** - +10❂ +20✭ 
 
 
-# Community Infrastructure
+# Jobs:
+
+## Community Infrastructure
 
 **Build a Path** - +5❂ +10✭ ♾
 
