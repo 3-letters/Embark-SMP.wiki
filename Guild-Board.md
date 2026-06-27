@@ -64,23 +64,36 @@
 
 ## Guild Infrastructure
 
-Rebuild the Lobby - +69❂ +138✭ ☼
+**Rebuild the Lobby** - +69❂ +138✭ ☼
 
-Rebuild the Reverie - +69❂ +138✭ ☼
+**Rebuild the Reverie** - +69❂ +138✭ ☼
 
-Rebuild the Library - +69❂ +138✭ ☼
+**Rebuild the Library** - +69❂ +138✭ ☼
 
-Rebuild the Blacksmith - +69❂ +138✭ ☼
+**Rebuild the Blacksmith** - +69❂ +138✭ ☼
 
-Rebuild the Messhall- +69❂ +138✭ ☼
+**Rebuild the Messhall** - +69❂ +138✭ ☼
 
-Rebuild the Guildmaster Rooms - +69❂ +138✭ ☼
+**Rebuild the Guildmaster Rooms** - +69❂ +138✭ ☼
 
-Rebuild the Map Room - +69❂ +138✭ ☼
+**Rebuild the Map Room** - +69❂ +138✭ ☼
 
-Rebuild the Meeting Hall - +69❂ +138✭ ☼
+**Rebuild the Meeting Hall** - +69❂ +138✭ ☼
 
-Rebuild the Stables - +69❂ +138✭ ☼
+**Rebuild the Stables** - +69❂ +138✭ ☼
 
-Rebuild the Bonfire - +69❂ +138✭ ☼
+**Rebuild the Bonfire** - +69❂ +138✭ ☼
 
+
+## Personal Projects:
+
+**Build a Starter Base** - +5❂ +10✭ ⚇
+
+**Build a Shop** - +16❂ +32✭ ⚇
+
+**Build a Parkour Challenge** - +10❂ +20✭ ♾
+
+**Build a Puzzle Challenge** - +20❂ +40✭ ♾
+
+
+## Player Challenges:
