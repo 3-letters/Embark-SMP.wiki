@@ -23,6 +23,8 @@ Generates a circle with a diameter of 16 blocks. All players within the circle r
 * Reverberating Screech (MP 5) - 50❂
 Fires a hypersonic blast that reflects off of walls. Deals more damage to armored entities.
 
+***
+
 # Path of the **Burrower**
 <img width="624" height="717" alt="image1" src="https://github.com/user-attachments/assets/a974ab57-fab0-487d-b821-15332c8a638b" />
 
