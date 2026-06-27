@@ -5,7 +5,7 @@
 
 **Foresight Badge** - Kill an Elder Guardian. +10❂ +20✭
 
-**Guard Badge** - Successfully defend a village from a raid. 
+**Guard Badge** - Successfully defend a village from a raid. +5❂ +10✭
 
 **Merchant Badge** - Visit every vanilla village.
 
