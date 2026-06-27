@@ -1,3 +1,4 @@
 # Guild Journal
-<img width="632" height="232" alt="guildbookrecipe" src="https://github.com/user-attachments/assets/2f3b173a-9628-425e-ae92-4d1848d244b7" />
+<img width="176" height="81" alt="image" src="https://github.com/user-attachments/assets/6b8be0d5-bda8-438b-a00e-c8518d56d15f" />
+
 
