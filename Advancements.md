@@ -11,21 +11,21 @@
 
 **Trailblazer Badge** - Visit every biome. +48❂ +144✭
 
-**Withered Badge** - 
+**Withered Badge** - Kill the Wither.
 
-**Cursebreaker Badge** - 
+**Cursebreaker Badge** - Kill a Warden.
 
-**Draconic Badge** - 
+**Draconic Badge** - Kill the Ender Dragon.
 
-**Slayer Badge** - 
+**Slayer Badge** - Kill all hostile monsters.
 
-**Witchcraft Badge** - 
+**Witchcraft Badge** - Kill a Witch at a Witch Hut
 
-**Spellbreaker Badge** - 
+**Spellbreaker Badge** - Obtain all spells?
 
-**Arachnology Badge** - 
+**Arachnology Badge** - Bane of Arthro sword?
 
-**Archeology Badge** - 
+**Archeology Badge** - Obtain all sherds or sniffer egg or something?
 
 **Pirate Badge** - 
 
@@ -33,7 +33,7 @@
 
 **Arid Badge** - 
 
-**Dungeoneer Badge** - 
+**Dungeoneer Badge** - Visit all dungeons?
 
 **Vanquisher Badge** - 
 
