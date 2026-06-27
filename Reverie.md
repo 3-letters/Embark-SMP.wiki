@@ -1,7 +1,7 @@
 <img width="512" height="433" alt="image" src="https://github.com/user-attachments/assets/34fdd325-f53d-4973-9de6-14974064e041" />
 
 # Path of the **Lorekeeper**
-## Passives:
+## Passives
 * Eidetic (I-V) - 15❂ (Each level doubles)
 Grants an additional Memory Point.
 * Quick Think (I-III) - 4❂ (Each level doubles)
@@ -11,7 +11,7 @@ Everytime you cast a rune, you have a 5% chance of not consuming any MP.
 * Llama Brain  - 24❂
 Your MP regenerates 33% faster while riding on a llama.
 
-## Echos:
+## Echos
 * Meditate (MP 1) - 5❂
 Causes the user to fall into a deep meditative state where MP and health regenerate faster.
 * Flashback (MP 4) - 16❂
