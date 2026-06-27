@@ -62,7 +62,7 @@
 
 **Build a Tavern** - +24❂ +48✭ ☼
 
-## Guild Infrastructure:
+## Guild Infrastructure
 
 Rebuild the Lobby - +69❂ +138✭ ☼
 
