@@ -4,10 +4,9 @@
 
 ∞ - Infinite claims
 
-☼ - 1 claim per world
-
 ⚇ - 1 claim per person
 
+☼ - 1 claim per world
 
 # Contests
 
