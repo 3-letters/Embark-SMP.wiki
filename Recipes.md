@@ -1,5 +1,6 @@
 # Guild Journal
 <img width="469" height="238" alt="image" src="https://github.com/user-attachments/assets/8d553845-2cc0-4d6e-8d32-db059b24c045" />
+
 * Badges  
 
 * Teams 
