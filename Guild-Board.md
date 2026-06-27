@@ -88,13 +88,12 @@
 
 ## Personal Projects
 
-**Build a Starter Base** - +5❂ +10✭ ⚇
+∞ **Build a Parkour Challenge** - +10❂ +20✭ 
 
-**Build a Shop** - +16❂ +32✭ ⚇
+∞ **Build a Puzzle Challenge** - +20❂ +40✭ 
 
-**Build a Parkour Challenge** - +10❂ +20✭ ♾
+⚇ **Build a Starter Base** - +5❂ +10✭ 
 
-**Build a Puzzle Challenge** - +20❂ +40✭ ♾
-
+⚇ **Build a Shop** - +16❂ +32✭ 
 
 ## Player Challenges
