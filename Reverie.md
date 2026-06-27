@@ -133,3 +133,37 @@ Shoots a beam shrinking any entity hit by it, additionally decreasing max health
 
 * Rodeo (MP 3) - x❂
 Lets you ride on top of the nearest mob.
+
+***
+
+# Path of the **Starfarer**
+<img width="623" height="726" alt="image7" src="https://github.com/user-attachments/assets/29ca6437-f7da-4f4b-b980-d7a530f781cf" />
+
+## Passives
+* Lighten I - x❂
+Increases your safe falling distance by 3 blocks.
+
+* Lighten II - x❂
+Increases your safe falling distance by 6 blocks.
+
+* Nictate - x❂
+Use blink at any vertical angle.
+
+* Shell Piracy - x❂
+Shulkers you kill always drop 2 shulker shells.
+
+* Rift Walker - x❂
+Connects the Overworld and the End together. Teleport to the End when above y = 640 in the Overworld and teleport to the Overworld when below y = 0 in the End.
+
+* Space Step - x❂
+Solidifies the space under your feet to give you another jump.
+
+## Echos
+* Blink (MP 3) - x❂
+Teleport forward 12 blocks horizontally.
+
+* Vacuum (MP 1) - x❂
+Teleports all dropped items in an 8 block radius to your location.
+
+* Hover (MP 6) - x❂
+Applies zero-gravity to yourself when aiming at the ground. Applies zero-gravity to other entities when used while looking at them, use again to disable.
