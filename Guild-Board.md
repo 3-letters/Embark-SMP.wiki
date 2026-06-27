@@ -28,41 +28,41 @@
 
 ∞ **Build a Road** - +10❂ +20✭ 
 
-**Mob Proof Spawn** - +69❂ +138✭ ☼
+∞ **Build a Community Farm** - +5❂ +10✭
 
-**Build a Jail** - +48❂ +96✭ ☼
+⚇ **Build a Garden** - +10❂ +20✭ 
 
-**Build a Graveyard** - +48❂ +96✭ ☼
+⚇ **Build a Statue** - +6❂ +12✭ 
 
-**Build a Bank** - +48❂ +96✭ ☼
+☼ **Mob Proof Spawn** - +69❂ +138✭
 
-**Build a Fire Station** - +48❂ +96✭ ☼
+☼ **Build a Jail** - +48❂ +96✭
 
-**Build a Hospital** - +64❂ +128✭ ☼
+☼ **Build a Graveyard** - +48❂ +96✭ 
 
-**Build a Creeper Farm** - +5❂ +10✭ ☼
+☼ **Build a Bank** - +48❂ +96✭ 
 
-**Build an Iron Farm** - +5❂ +10✭ ☼
+☼ **Build a Fire Station** - +48❂ +96✭ 
 
-**Build a Slime Farm** - +5❂ +10✭ ☼
+☼ **Build a Hospital** - +64❂ +128✭ 
 
-**Build a Community Farm** - +5❂ +10✭ ♾
+☼ **Build a Creeper Farm** - +5❂ +10✭ 
 
-**Build a Fountain** - +6❂ +12✭ ☼
+☼ **Build an Iron Farm** - +5❂ +10✭ 
 
-**Build a Garden** - +10❂ +20✭ ⚇
+☼ **Build a Slime Farm** - +5❂ +10✭ 
 
-**Build a Statue** - +6❂ +12✭ ⚇
+☼ **Build a Fountain** - +6❂ +12✭ 
 
-**Build a Dock** - +69❂ +138✭ ☼
+☼ **Build a Dock** - +69❂ +138✭ 
 
-**Build a Ranch** - +32❂ +64✭ ☼
+☼ **Build a Ranch** - +32❂ +64✭ 
 
-**Build an Egg Farm** - +16❂ +32✭ ☼
+☼ **Build an Egg Farm** - +16❂ +32✭ 
 
-**Build a Crop Farm** - +24❂ +48✭ ☼
+☼ **Build a Crop Farm** - +24❂ +48✭ 
 
-**Build a Tavern** - +24❂ +48✭ ☼
+☼ **Build a Tavern** - +24❂ +48✭ 
 
 ## Guild Infrastructure
 
