@@ -6,20 +6,26 @@
 ## Passives
 * Eidetic (I-V) - 15❂ (Each level doubles)
 Grants an additional Memory Point.
+
 * Quick Think (I-III) - 4❂ (Each level doubles)
 MP regenerates 1 second faster (+1 per level).
+
 * Critical Cast - 20❂
 Everytime you cast a rune, you have a 5% chance of not consuming any MP.
+
 * Llama Brain  - 24❂
 Your MP regenerates 33% faster while riding on a llama.
 
 ## Echos
 * Meditate (MP 1) - 5❂
 Causes the user to fall into a deep meditative state where MP and health regenerate faster.
+
 * Flashback (MP 4) - 16❂
 After 5 seconds, teleport to where you casted the rune. Your health is also reset to the amount at time of casting.
+
 * Memory Field (MP 5) - 50❂
 Generates a circle with a diameter of 16 blocks. All players within the circle regenerate MP 50% faster.
+
 * Reverberating Screech (MP 5) - 50❂
 Fires a hypersonic blast that reflects off of walls. Deals more damage to armored entities.
 
@@ -31,20 +37,26 @@ Fires a hypersonic blast that reflects off of walls. Deals more damage to armore
 ## Passives
 * Tunneler - 4❂
 Mine blocks 25% faster while below Y = 64.
+
 * Smelting Touch  - 40❂
 Automatically smelts iron, gold and copper ore when mined.
+
 * Sheer Pressure  - 15❂
 Grants a small chance of coal ore dropping 1 diamond when mined.
+
 * Goblin (I-III)  - 12❂ (Each)
 Reduces your size by 15% at the cost of 1 heart.
 
 ## Echos
 * Echolocation (MP 3) - 8❂
 See all entities within 32 blocks of you for 5 seconds.
+
 * Obsidian Skin (MP 4) - 12❂
 Grants Fire Resistance and Resistance I for 20 seconds while slightly increasing your gravity.
+
 * Human Drill (MP 5) - 18❂
 Causes the user to spin in circles drilling downwards. The effect lasts for 4 seconds or until you drill into an air pocket.
+
 * Excavator (MP 5) - 40❂
 When mining with a pickaxe, a 3x3 plane of blocks around the mined block also breaks.
 
@@ -60,19 +72,27 @@ Gives an extra boost of wind when opening elytra.
 ## Echos
 * Torrent (MP 1) - 2❂
 Shoots a short-range beam of water, dealing damage and extinguishing fire.
+
 * Sleet (MP 2) - 6❂
 Shoots a short-range beam of ice, dealing damage, applying slowness III and freezing water.
+
 * Gust (MP 2) - 8❂
 A violent burst of wind that pushes you backward and enemies forward.
+
 * Wall (MP 2) - 8❂
 A solid wall that erupts out of the ground 2 blocks in front of you.
+
 * Fireball (MP 2) - 8❂
 Shoots an explosive and dangerous fireball.
+
 * Lightning Burst (MP 3) - 12❂
 Shoots an arc of lightning dealing damage. Deals more damage to armored entities.
+
 * Solid Cloud (MP 3) - 18❂
 Places a solid 3x3 platform under your feet.
+
 * Seismic Pulse (MP 6) - 18❂
 Launches all entities within 8 blocks upwards. The launch height is proportional to your fall speed.
+
 * Radiant Light (MP 6) - 36❂
 Shoots a righteous beam of light doing massive damage and reflecting off of walls. The damage doubles against undead creatures. 
