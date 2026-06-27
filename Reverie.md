@@ -48,16 +48,16 @@ Grants a small chance of coal ore dropping 1 diamond when mined.
 Reduces your size by 15% at the cost of 1 heart.
 
 ## Echos
-* Echolocation (MP 3) - 8❂
+* **Echolocation** (MP 3) - 8❂
 See all entities within 32 blocks of you for 5 seconds.
 
-* Obsidian Skin (MP 4) - 12❂
+* **Obsidian Skin** (MP 4) - 12❂
 Grants Fire Resistance and Resistance I for 20 seconds while slightly increasing your gravity.
 
-* Human Drill (MP 5) - 18❂
+* **Human Drill** (MP 5) - 18❂
 Causes the user to spin in circles drilling downwards. The effect lasts for 4 seconds or until you drill into an air pocket.
 
-* Excavator (MP 5) - 40❂
+* **Excavator** (MP 5) - 40❂
 When mining with a pickaxe, a 3x3 plane of blocks around the mined block also breaks.
 
 ***
@@ -66,35 +66,35 @@ When mining with a pickaxe, a 3x3 plane of blocks around the mined block also br
 <img width="623" height="724" alt="image9" src="https://github.com/user-attachments/assets/7bdc5be3-f43e-4840-a235-7d06844d5874" />
 
 ## Passives
-* Takeoff - 30❂
+* **Takeoff** - 30❂
 Gives an extra boost of wind when opening elytra.
 
 ## Echos
-* Torrent (MP 1) - 2❂
+* **Torrent** (MP 1) - 2❂
 Shoots a short-range beam of water, dealing damage and extinguishing fire.
 
-* Sleet (MP 2) - 6❂
+* **Sleet** (MP 2) - 6❂
 Shoots a short-range beam of ice, dealing damage, applying slowness III and freezing water.
 
-* Gust (MP 2) - 8❂
+* **Gust** (MP 2) - 8❂
 A violent burst of wind that pushes you backward and enemies forward.
 
-* Wall (MP 2) - 8❂
+* **Wall** (MP 2) - 8❂
 A solid wall that erupts out of the ground 2 blocks in front of you.
 
-* Fireball (MP 2) - 8❂
+* **Fireball** (MP 2) - 8❂
 Shoots an explosive and dangerous fireball.
 
-* Lightning Burst (MP 3) - 12❂
+* **Lightning Burst** (MP 3) - 12❂
 Shoots an arc of lightning dealing damage. Deals more damage to armored entities.
 
-* Solid Cloud (MP 3) - 18❂
+* **Solid Cloud** (MP 3) - 18❂
 Places a solid 3x3 platform under your feet.
 
-* Seismic Pulse (MP 6) - 18❂
+* **Seismic Pulse** (MP 6) - 18❂
 Launches all entities within 8 blocks upwards. The launch height is proportional to your fall speed.
 
-* Radiant Light (MP 6) - 36❂
+* **Radiant Light** (MP 6) - 36❂
 Shoots a righteous beam of light doing massive damage and reflecting off of walls. The damage doubles against undead creatures. 
 
 ***
@@ -103,35 +103,35 @@ Shoots a righteous beam of light doing massive damage and reflecting off of wall
 <img width="623" height="726" alt="image4" src="https://github.com/user-attachments/assets/b0647e97-57b4-46f0-bf12-857f18bf1d55" />
 
 ## Passives
-* Empathy - x❂
+* **Empathy** - x❂
 When crouching, reveals the health of whatever entity is being looked at.
 
-* Trusted Rider - x❂
+* **Trusted Rider** - x❂
 Makes any mob you ride move 50% faster.
 
-* Extreme Balance - x❂
+* **Extreme Balance** - x❂
 Allows more entities to be ridden when you use Rodeo. These entities primarily include projectiles.
 
 ## Echos
-* Swift Stride (MP 2) - x❂
+* **Swift Stride** (MP 2) - x❂
 Grants a short burst of speed when activated. Additionally grants the speed boost to any mob you ride.
 
-* Bounce Bush (MP 2) - x❂
+* **Bounce Bush** (MP 2) - x❂
 Grows a bouncy bush beneath you upon touching the ground, launching you. Can be chained for increasing height, or negating fall damage when crouching.
 
-* Camouflage (MP 5) - x❂
+* **Camouflage** (MP 5) - x❂
 Grants true invisibility that hides armor, ending upon being damaged or damaging an entity. Melee attacks dealt while activated hit for 40% more damage.
 
-* Healing Aura (MP 4) - x❂
+* **Healing Aura** (MP 4) - x❂
 Creates a radius of healing around you.
 
-* Grow (MP 2) - x❂
+* **Grow** (MP 2) - x❂
 Shoots a beam enlarging any entity hit by it, additionally increasing max health.
 
-* Shrink (MP 2) - x❂
+* **Shrink** (MP 2) - x❂
 Shoots a beam shrinking any entity hit by it, additionally decreasing max health.
 
-* Rodeo (MP 3) - x❂
+* **Rodeo** (MP 3) - x❂
 Lets you ride on top of the nearest mob.
 
 ***
@@ -140,30 +140,30 @@ Lets you ride on top of the nearest mob.
 <img width="623" height="726" alt="image7" src="https://github.com/user-attachments/assets/29ca6437-f7da-4f4b-b980-d7a530f781cf" />
 
 ## Passives
-* Lighten I - x❂
+* **Lighten I** - x❂
 Increases your safe falling distance by 3 blocks.
 
-* Lighten II - x❂
+* **Lighten II** - x❂
 Increases your safe falling distance by 6 blocks.
 
-* Nictate - x❂
+* **Nictate** - x❂
 Use blink at any vertical angle.
 
-* Shell Piracy - x❂
+* **Shell Piracy** - x❂
 Shulkers you kill always drop 2 shulker shells.
 
-* Rift Walker - x❂
+* **Rift Walker** - x❂
 Connects the Overworld and the End together. Teleport to the End when above y = 640 in the Overworld and teleport to the Overworld when below y = 0 in the End.
 
-* Space Step - x❂
+* **Space Step** - x❂
 Solidifies the space under your feet to give you another jump.
 
 ## Echos
-* Blink (MP 3) - x❂
+* **Blink** (MP 3) - x❂
 Teleport forward 12 blocks horizontally.
 
-* Vacuum (MP 1) - x❂
+* **Vacuum** (MP 1) - x❂
 Teleports all dropped items in an 8 block radius to your location.
 
-* Hover (MP 6) - x❂
+* **Hover** (MP 6) - x❂
 Applies zero-gravity to yourself when aiming at the ground. Applies zero-gravity to other entities when used while looking at them, use again to disable.
