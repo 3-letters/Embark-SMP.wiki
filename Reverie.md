@@ -96,3 +96,37 @@ Launches all entities within 8 blocks upwards. The launch height is proportional
 
 * Radiant Light (MP 6) - 36❂
 Shoots a righteous beam of light doing massive damage and reflecting off of walls. The damage doubles against undead creatures. 
+
+***
+
+# Path of the **Sylvan**
+<img width="623" height="726" alt="image4" src="https://github.com/user-attachments/assets/b0647e97-57b4-46f0-bf12-857f18bf1d55" />
+
+## Passives
+* Six Eyes - x❂
+When crouching, reveals the health of whatever entity is being looked at.
+
+* x - x❂
+x
+
+* x - x❂
+x
+
+## Echos
+* Bladelock (MP x) - x❂
+Grants a short burst of speed when activated.
+
+* Gentle Criminal (MP x) - x❂
+Grows a bouncy bush beneath you upon touching the ground, launching you. Can be chained for increasing height, negating fall damage.
+
+* Devoid (MP x) - x❂
+Grants true invisibility that hides armor, ending upon being damaged or damaging an entity. Melee attacks dealt while activated hit for 40% more damage.
+
+* Golden Guardian (MP x) - x❂
+Creates a radius of healing around you.
+
+* Ant-Man (MP x) - x❂
+Shoots a beam enlarging any entity hit by it, additionally increasing max health.
+
+* Ant-Man and the Wasp (MP x) - x❂
+Shoots a beam shrinking any entity hit by it, additionally decreasing max health.
