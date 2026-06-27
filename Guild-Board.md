@@ -7,7 +7,7 @@
 **⚇** - 1 claim per person
 
 
-# Contests:
+# Contests
 
 **Base Contest** - +10❂ +20✭ 
 
