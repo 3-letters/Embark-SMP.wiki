@@ -6,6 +6,7 @@
 
 **⚇** - 1 claim per person
 
+
 # Contests:
 
 **Base Contest** - +10❂ +20✭ 
@@ -15,4 +16,47 @@
 **Puzzle Contest** - +10❂ +20✭ 
 
 **Name the Guild** - +10❂ +20✭ 
+
+
+# Community Infrastructure:
+
+**Build a Path** - +5❂ +10✭ ♾
+
+**Build a Road** - +10❂ +20✭ ♾
+
+**Mob Proof Spawn** - +69❂ +138✭ ☼
+
+**Build a Jail** - +48❂ +96✭ ☼
+
+**Build a Graveyard** - +48❂ +96✭ ☼
+
+**Build a Bank** - +48❂ +96✭ ☼
+
+**Build a Fire Station** - +48❂ +96✭ ☼
+
+**Build a Hospital** - +64❂ +128✭ ☼
+
+**Build a Creeper Farm** - +5❂ +10✭ ☼
+
+**Build an Iron Farm** - +5❂ +10✭ ☼
+
+**Build a Slime Farm** - +5❂ +10✭ ☼
+
+**Build a Community Farm** - +5❂ +10✭ ♾
+
+**Build a Fountain** - +6❂ +12✭ ☼
+
+**Build a Garden** - +10❂ +20✭ ⚇
+
+**Build a Statue** - +6❂ +12✭ ⚇
+
+**Build a Dock** - +69❂ +138✭ ☼
+
+**Build a Ranch** - +32❂ +64✭ ☼
+
+**Build an Egg Farm** - +16❂ +32✭ ☼
+
+**Build a Crop Farm** - +24❂ +48✭ ☼
+
+**Build a Tavern** - +24❂ +48✭ ☼
 
