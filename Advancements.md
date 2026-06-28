@@ -7,33 +7,33 @@
 
 **Guard Badge** - Successfully defend a village from a raid. +5❂ +10✭
 
-**Merchant Badge** - Visit every vanilla village.
+**Merchant Badge** - Visit every type of vanilla village.
 
 **Trailblazer Badge** - Visit every biome. +48❂ +144✭
 
-**Withered Badge** - Kill the Wither.
+**Withered Badge** - Kill a Wither.
 
 **Cursebreaker Badge** - Kill a Warden.
 
-**Draconic Badge** - Kill the Ender Dragon.
+**Draconic Badge** - Kill an Ender Dragon.
 
-**Slayer Badge** - Kill all hostile monsters.
+**Slayer Badge** - Kill a Ravager.
 
-**Witchcraft Badge** - Kill a Witch at a Witch Hut
+**Witchcraft Badge** - Kill a Witch in a Swamp Hut.
 
-**Spellbreaker Badge** - Obtain all spells?
+**Spellbreaker Badge** - Kill an Evoker in a Woodland Mansion.
 
-**Arachnology Badge** - Bane of Arthro sword?
+**Arachnology Badge** - Kill a Cave Spider in a Mineshaft.
 
-**Archeology Badge** - Obtain all sherds or sniffer egg or something?
+**Archeology Badge** - Excavate a Pottery Sherd while in a Trail Ruins.
 
-**Pirate Badge** - 
+**Pirate Badge** - Find a Heart of the Sea in a buried treasure chest.
 
-**Lush Badge** - 
+**Lush Badge** - Find a Jungle Temple.
 
-**Arid Badge** - 
+**Arid Badge** - Find a Desert Temple.
 
-**Dungeoneer Badge** - Visit all dungeons?
+**Dungeoneer Badge** - Unlock an Ominous Vault.
 
 **Vanquisher Badge** - 
 
