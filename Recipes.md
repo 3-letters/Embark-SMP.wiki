@@ -1,5 +1,6 @@
 # Guild Journal
 <img width="469" height="238" alt="image" src="https://github.com/user-attachments/assets/8d553845-2cc0-4d6e-8d32-db059b24c045" />
+<img width="231" height="124" alt="image" src="https://github.com/user-attachments/assets/2e5a1920-6add-4911-8b5d-4d7022a11896" />
 
 * Allows personal management with badges, teams, stats, the Reverie, and your personal options.
 
