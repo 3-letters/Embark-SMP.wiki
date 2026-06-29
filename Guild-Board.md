@@ -259,13 +259,36 @@
 
 ## Personal Projects
 
-∞ **Build a Parkour Challenge** - +10❂ +20✭ 
+<details>
+<summary>⚇ **Build a Starter Base** - +5❂ +10✭</summary>
+<ul><li>Location: anywhere</li></ul>
+</ul><li>The interior must at least be 7 by 7 blocks.</li>
+<li>Include: storage, respawn point, & an entrance.</li></ul>
+</details>
 
-∞ **Build a Puzzle Challenge** - +20❂ +40✭ 
+<details>
+<summary>⚇ Build a Shop - +16❂ +32✭</summary>
+<ul><li>Location: anywhere</li></ul>
+</ul><li>Must provide a replenishable good or service.</li>
+<li>Must include functionality when the owner is offline.</li>
+<li>Effort must be put into aesthetics.</li></ul>
+</details>
 
-⚇ **Build a Starter Base** - +5❂ +10✭ 
+<details>
+<summary>∞ Build a Parkour Challenge - +10❂ +20✭</summary>
+<ul><li>Location: anywhere</li></ul>
+</ul><li>An average run must take at least 30 seconds.</li>
+<li>Floating blocks must adhere to the theme.</li>
+<li>Effort must be put into aesthetics.</li></ul>
+</details>
 
-⚇ **Build a Shop** - +16❂ +32✭ 
+<details>
+<summary>∞ Build a Puzzle Challenge - +20❂ +40✭</summary>
+<ul><li>Location: anywhere</li></ul>
+</ul><li>An average run must take at least 1 minute.</li>
+<li>The solution to the puzzle must be interesting.</li>
+<li>Effort must be put into aesthetics.</li></ul>
+</details>
 
 ## Player Challenges
 
