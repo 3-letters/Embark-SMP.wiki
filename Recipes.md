@@ -16,6 +16,6 @@
 * Others must be invited through the Guild Journal.
 
 # Growth Reset
-<img width="469" height="238" alt="image" src="https://github.com/user-attachments/assets/45ef4b84-3cb4-4abb-865e-df94902d4515" />
+<img width="469" height="238" alt="image" src="https://github.com/user-attachments/assets/803bb16d-c68d-4297-b09e-3c4fe9dbb5ac" />
 
 * Resets the scale and gravity modifiers of a nearby mob.
