@@ -30,7 +30,12 @@
 <li>Must be walkable without jumping.</li></ul>
 </details>
 
-∞ **Build a Road** - +10❂ +20✭ 
+<details>
+<summary>∞ Build a Road - +10❂ +20✭</summary>
+<ul><li>Must be at least 32 blocks long & 5 blocks wide.</li>
+<li>Match the blocks to the environment.</li>
+<li>Must be walkable without jumping.</li></ul>
+</details>
 
 ∞ **Build a Community Farm** - +5❂ +10✭
 
