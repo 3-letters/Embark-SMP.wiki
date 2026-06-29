@@ -41,28 +41,32 @@
 
 <details>
 <summary>☼ Mob Proof Spawn - +69❂ +138✭</summary>
-<ul><li>Do not spam torches or other light sources.</li>
+<ul><li>Location: spawn</li></ul>
+</ul><li>Do not spam torches or other light sources.</li>
 <li>Must be structures like lamps near streets.</li>
 <li>Hidden light sources allowed in non-city zones.</li></ul>
 </details>
 
 <details>
 <summary>☼ Build a Courthouse - +48❂ +96✭</summary>
-<ul><li>Must be at least 32 by 32 blocks (2 by 2 chunks).</li>
+<ul><li>Location: spawn</li></ul>
+</ul><li>Must be at least 32 by 32 blocks (2 by 2 chunks).</li>
 <li>Include: jury bench, counsel tables, & a judge podium.</li>
 <li>Must include judge and jury chambers.</li></ul>
 </details>
 
 <details>
 <summary>☼ Build a Jail - +48❂ +96✭</summary>
-<ul><li>Must be at least 32 by 32 blocks (2 by 2 chunks).</li>
+<ul><li>Location: at or near spawn</li></ul>
+</ul><li>Must be at least 32 by 32 blocks (2 by 2 chunks).</li>
 <li>Include: at least 8 cells, prison yard, & a secret escape.</li>
 <li>Include: a place for officers to work.</li></ul>
 </details>
 
 <details>
 <summary>☼ Build a Graveyard - +48❂ +96✭</summary>
-<ul><li>Must be at least 32 by 32 blocks (2 by 2 chunks).</li>
+<ul><li>Location: outskirts of spawn</li></ul>
+</ul><li>Must be at least 32 by 32 blocks (2 by 2 chunks).</li>
 <li>Provide adequate space for each grave.</li>
 <li>Add entrance for catacombs (coming soon).</li></ul>
 </details>
