@@ -1,15 +1,15 @@
 ## Exploration
 **Ethereal Badge** - Kill a Shulker in an End City.
 
-**Bacon Badge** - Kill a Piglin Brute in a Bastion. +6❂ +12✭
+**Bacon Badge** - Kill a Piglin Brute in a Bastion.
 
-**Guard Badge** - Successfully defend a village from a raid. +5❂ +10✭
+**Guard Badge** - Successfully defend a village from a raid.
 
 **Merchant Badge** - Visit every type of vanilla village.
 
-**Trailblazer Badge** - Visit every biome. +48❂ +144✭
+**Trailblazer Badge** - Visit every biome.
 
-**Foresight Badge** - Kill an Elder Guardian. +10❂ +20✭
+**Foresight Badge** - Kill an Elder Guardian.
 
 **Slayer Badge** - Kill a Ravager.
 
