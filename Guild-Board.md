@@ -23,8 +23,6 @@
 
 ## Community Infrastructure
 
-∞ **Build a Path** - +5❂ +10✭ 
-
 <details>
 <summary>∞ **Build a Path** - +5❂ +10✭</summary>
 <ul><li>Must be at least 32 blocks long & 3 blocks wide.</li>
