@@ -28,6 +28,7 @@
 <ul><li>Must be at least 32 blocks long & 3 blocks wide.</li>
 <li>Match the blocks to the environment.</li>
 <li>Must be walkable without jumping.</li></ul>
+<li>Location: anywhere</li>
 </details>
 
 <details>
@@ -56,6 +57,13 @@
 <ul><li>Must be at least 32 by 32 blocks (2 by 2 chunks).</li>
 <li>Include: at least 8 cells, prison yard, & a secret escape.</li>
 <li>Include: a place for officers to work.</li></ul>
+</details>
+
+<details>
+<summary>☼ Build a Graveyard - +48❂ +96✭</summary>
+<ul><li>Must be at least 32 by 32 blocks (2 by 2 chunks).</li>
+<li>Provide adequate space for each grave.</li>
+<li>Add entrance for catacombs (coming soon).</li></ul>
 </details>
 
 ## Guild Infrastructure
