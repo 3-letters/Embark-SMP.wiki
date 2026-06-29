@@ -17,7 +17,7 @@ MP regenerates 2 seconds faster.
 MP regenerates 3 seconds faster.
 
 * **Critical Cast** - 20❂
-Everytime you cast a rune, you have a 5% chance of not consuming any MP.
+Every time you cast a rune, you have a 5% chance of not consuming any MP.
 
 * **Llama Brain** - 24❂
 Your MP regenerates 33% faster while riding on a llama.
@@ -112,17 +112,17 @@ Shoots a righteous beam of light that deals massive damage. The damage doubles a
 * **Empathy** - 6❂
 Crouch while looking at an entity to view their health.
 
-* **Trusted Rider** - x❂
+* **Trusted Rider** - 9❂
 Makes any mob you ride move 50% faster.
 
-* **Extreme Balance** - x❂
+* **Extreme Balance** - 36❂
 Allows more entities to be ridden when you use Rodeo. These entities primarily include projectiles.
 
 ## Echos
-* **Swift Stride** (MP 2) - x❂
+* **Swift Stride** (MP 2) - 3❂
 Gain Speed X and Jump Boost II for 2 seconds. Also applies to any mount you are riding.
 
-* **Bounce Bush** (MP 2) - x❂
+* **Bounce Bush** (MP 2) - 5❂
 Bounces you up the next time you touch the ground. Chaining multiple bushes together creates increasingly high bounces.
 
 * **Camouflage** (MP 5) - 30❂
@@ -131,13 +131,13 @@ Grants invisibility, Speed I, Jump Boost I, and hides your armor for 15 seconds.
 * **Healing Aura** (MP 4) - 15❂
 Heals 5 hearts for all mobs within 6 blocks. However, it will deal damage to undead mobs instead.
 
-* **Grow** (MP 2) - x❂
+* **Grow** (MP 2) - 30❂
 Shoots a ray that increases the scale of a mob by 10%. Also adds 1 heart to their max health.
 
 * **Shrink** (MP 2) - 45❂
 Shoots a ray that decreases the scale of a mob by 10%. Also removes 1 heart from their max health.
 
-* **Rodeo** (MP 3) - x❂
+* **Rodeo** (MP 3) - 18❂
 Ride the closest mob within 12 blocks.
 
 ***
@@ -146,30 +146,30 @@ Ride the closest mob within 12 blocks.
 <img width="623" height="726" alt="image7" src="https://github.com/user-attachments/assets/29ca6437-f7da-4f4b-b980-d7a530f781cf" />
 
 ## Passives
-* **Lighten I** - x❂
+* **Lighten I** - 6❂
 Increases your safe falling distance by 3 blocks.
 
-* **Lighten II** - x❂
+* **Lighten II** - 12❂
 Increases your safe falling distance by 6 blocks.
 
-* **Nictate** - x❂
+* **Nictate** - 35❂
 Use blink at any vertical angle.
 
-* **Shell Piracy** - x❂
+* **Shell Piracy** - 16❂
 Shulkers you kill always drop 2 shulker shells.
 
-* **Rift Walker** - x❂
+* **Rift Walker** - 24❂
 Connects the Overworld and the End together. Teleport to the End when above y = 640 in the Overworld and teleport to the Overworld when below y = 0 in the End.
 
-* **Space Step** - x❂
+* **Space Step** - 40❂
 Solidifies the space under your feet to give you another jump.
 
 ## Echos
-* **Blink** (MP 3) - x❂
+* **Blink** (MP 3) - 15❂
 Teleport forward 12 blocks horizontally.
 
-* **Vacuum** (MP 1) - x❂
+* **Vacuum** (MP 1) - 24❂
 Automatically sucks up items within 8 blocks.
 
-* **Hover** (MP 6) - x❂
+* **Hover** (MP 6) - 32❂
 Applies permanent zero-gravity to an entity. Look straight down to apply the effect to yourself.
