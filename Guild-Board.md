@@ -260,7 +260,7 @@
 ## Personal Projects
 
 <details>
-<summary>⚇ **Build a Starter Base** - +5❂ +10✭</summary>
+<summary>⚇ Build a Starter Base - +5❂ +10✭</summary>
 <ul><li>Location: anywhere</li></ul>
 </ul><li>The interior must at least be 7 by 7 blocks.</li>
 <li>Include: storage, respawn point, & an entrance.</li></ul>
