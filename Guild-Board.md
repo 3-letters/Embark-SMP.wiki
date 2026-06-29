@@ -37,41 +37,26 @@
 <li>Must be walkable without jumping.</li></ul>
 </details>
 
-∞ **Build a Community Farm** - +5❂ +10✭
+<details>
+<summary>☼ Mob Proof Spawn - +69❂ +138✭</summary>
+<ul><li>Do not spam torches or other light sources.</li>
+<li>Must be structures like lamps near streets.</li>
+<li>Hidden light sources allowed in non-city zones.</li></ul>
+</details>
 
-⚇ **Build a Garden** - +10❂ +20✭ 
+<details>
+<summary>☼ Build a Courthouse - +48❂ +96✭</summary>
+<ul><li>Must be at least 32 by 32 blocks (2 by 2 chunks).</li>
+<li>Include: jury bench, counsel tables, & a judge podium.</li>
+<li>Must include judge and jury chambers.</li></ul>
+</details>
 
-⚇ **Build a Statue** - +6❂ +12✭ 
-
-☼ **Mob Proof Spawn** - +69❂ +138✭
-
-☼ **Build a Jail** - +48❂ +96✭
-
-☼ **Build a Graveyard** - +48❂ +96✭ 
-
-☼ **Build a Bank** - +48❂ +96✭ 
-
-☼ **Build a Fire Station** - +48❂ +96✭ 
-
-☼ **Build a Hospital** - +64❂ +128✭ 
-
-☼ **Build a Creeper Farm** - +5❂ +10✭ 
-
-☼ **Build an Iron Farm** - +5❂ +10✭ 
-
-☼ **Build a Slime Farm** - +5❂ +10✭ 
-
-☼ **Build a Fountain** - +6❂ +12✭ 
-
-☼ **Build a Dock** - +69❂ +138✭ 
-
-☼ **Build a Ranch** - +32❂ +64✭ 
-
-☼ **Build an Egg Farm** - +16❂ +32✭ 
-
-☼ **Build a Crop Farm** - +24❂ +48✭ 
-
-☼ **Build a Tavern** - +24❂ +48✭ 
+<details>
+<summary>☼ Build a Jail - +48❂ +96✭</summary>
+<ul><li>Must be at least 32 by 32 blocks (2 by 2 chunks).</li>
+<li>Include: at least 8 cells, prison yard, & a secret escape.</li>
+<li>Include: a place for officers to work.</li></ul>
+</details>
 
 ## Guild Infrastructure
 
