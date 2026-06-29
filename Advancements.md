@@ -3,21 +3,23 @@
 
 **Bacon Badge** - Kill a Piglin Brute in a Bastion. +6❂ +12✭
 
-**Foresight Badge** - Kill an Elder Guardian. +10❂ +20✭
-
 **Guard Badge** - Successfully defend a village from a raid. +5❂ +10✭
 
 **Merchant Badge** - Visit every type of vanilla village.
 
 **Trailblazer Badge** - Visit every biome. +48❂ +144✭
 
-**Withered Badge** - Kill a Wither.
+**Foresight Badge** - Kill an Elder Guardian. +10❂ +20✭
+
+**Slayer Badge** - Kill a Ravager.
 
 **Cursebreaker Badge** - Kill a Warden.
 
+**Withered Badge** - Kill a Wither.
+
 **Draconic Badge** - Kill an Ender Dragon.
 
-**Slayer Badge** - Kill a Ravager.
+**Vanquisher Badge** - Kill all hostile mobs.
 
 **Witchcraft Badge** - Kill a Witch in a Swamp Hut.
 
