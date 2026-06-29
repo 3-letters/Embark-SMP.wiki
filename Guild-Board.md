@@ -25,6 +25,10 @@
 
 ∞ **Build a Path** - +5❂ +10✭ 
 
+* Must be at least 32 blocks long & 3 blocks wide.
+* Match the blocks to the environment.
+* Must be walkable without jumping.
+
 ∞ **Build a Road** - +10❂ +20✭ 
 
 ∞ **Build a Community Farm** - +5❂ +10✭
