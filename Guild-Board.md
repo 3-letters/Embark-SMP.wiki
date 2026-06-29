@@ -27,8 +27,8 @@
 <summary>∞ Build a Path - +5❂ +10✭</summary>
 <ul><li>Must be at least 32 blocks long & 3 blocks wide.</li>
 <li>Match the blocks to the environment.</li>
-<li>Must be walkable without jumping.</li></ul>
-<li>Location: anywhere</li>
+<li>Must be walkable without jumping.</li>
+<li>Location: anywhere</li></ul>
 </details>
 
 <details>
