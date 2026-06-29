@@ -37,7 +37,34 @@
 
 **Dungeoneer Badge** - Unlock an Ominous Vault.
 
-**Vanquisher Badge** - 
 
 ## Guild Tasks
-(il move the right ones here later)
+**Rookie Badge** - Take your first steps on the server.
+
+**Friendship Badge** - Say hello to Hugh, the guild receptionist.
+
+**Bookkeeper Badge** - Open a Guild Journal for the first time.
+
+**Paycheck Badge** - Complete your first job.
+
+**Respect Badge** - Buy something in the Reverie.
+
+**Smithing Badge** - Use the Rune Forge to apply an Echo to another item.
+
+**Boring Badge** - Obtain a Blank Echo Rune.
+
+**Serenity Badge** - Go AFK in the Reverie and see what happens...
+
+**Worker Badge** - Reach 1 day of playtime.
+
+**Captain Badge** - Reach 7 days of playtime.
+
+[MORE PLAYTIME BADGES LIKELY]
+
+**5 Badge** - Reach Guild Level 5
+
+**20 Badge** - Reach Guild Level 20
+
+**50 Badge** - Reach Guild Level 50
+
+**100 Badge** - Reach Guild Level 100
