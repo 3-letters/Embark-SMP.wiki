@@ -25,6 +25,11 @@
 
 ∞ **Build a Path** - +5❂ +10✭ 
 
+`<details>
+<summary>Example</summary>
+<ul><li>This dropdown contains</li>
+<li>a list!</li></ul>
+</details>`
 * Must be at least 32 blocks long & 3 blocks wide.
 * Match the blocks to the environment.
 * Must be walkable without jumping.
