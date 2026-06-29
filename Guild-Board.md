@@ -185,26 +185,77 @@
 
 ## Guild Infrastructure
 
-☼ **Rebuild the Lobby** - +69❂ +138✭ 
+<details>
+<summary>☼ Rebuild the Lobby - +69❂ +138✭</summary>
+<ul><li>Location: the guild</li></ul>
+</ul><li>Build a room for (placeholder) and the Guild Board.</li>
+<li>(placeholder) must have a desk.</li></ul>
+</details>
 
-☼ **Rebuild the Reverie** - +69❂ +138✭ 
+<details>
+<summary>☼ Rebuild the Reverie- +69❂ +138✭</summary>
+<ul><li>Location: the guild</li></ul>
+</ul><li>The Reverie must be outside.</li>
+<li>Must have sky access.</li>
+<li>Make a garden surrounding the Reverie.</li></ul>
+</details>
 
-☼ **Rebuild the Library** - +69❂ +138✭ 
+<details>
+<summary>☼ Rebuild the Library - +69❂ +138✭</summary>
+<ul><li>Location: the guild</li></ul>
+</ul><li>Must include a max enchanting setup.</li>
+<li>Include: chiseled bookshelves, lapis, and a grindstone.</li></ul>
+</details>
 
-☼ **Rebuild the Blacksmith** - +69❂ +138✭ 
+<details>
+<summary>☼ Rebuild the Blacksmith - +69❂ +138✭</summary>
+<ul><li>Location: the guild</li></ul>
+</ul><li>Add a forge into the room.</li>
+<li>Include: anvil, smithing table, and a grindstone.</li></ul>
+</details>
 
-☼ **Rebuild the Messhall** - +69❂ +138✭ 
+<details>
+<summary>☼ Rebuild the Messhall- +69❂ +138✭</summary>
+<ul><li>Location: the guild</li></ul>
+</ul><li>Must have x seats surrounding dining tables.</li>
+<li>Must include a kitchen.</li></ul>
+</details>
 
-☼ **Rebuild the Guildmaster Rooms** - +69❂ +138✭ 
+<details>
+<summary>☼ Rebuild the Guildmaster Rooms- +69❂ +138✭</summary>
+<ul><li>Location: the guild</li></ul>
+</ul><li>Build 3 offices for the guild masters.</li>
+<li>Each office should have a desk.</li></ul>
+</details>
 
-☼ **Rebuild the Map Room** - +69❂ +138✭ 
+<details>
+<summary>☼ Rebuild the Map Room - +69❂ +138✭</summary>
+<ul><li>Location: the guild</li></ul>
+</ul><li>Map out & display spawn with item frames.</li>
+<li>Include: cartography table.</li>
+<li>Must have a basement for archiving maps.</li></ul>
+</details>
 
-☼ **Rebuild the Meeting Hall** - +69❂ +138✭ 
+<details>
+<summary>☼ Rebuild the Meeting Hall - +69❂ +138✭</summary>
+<ul><li>Location: the guild</li></ul>
+</ul><li>Must have x seats surrounding a meeting table.</li></ul>
+</details>
 
-☼ **Rebuild the Stables** - +69❂ +138✭ 
+<details>
+<summary>☼ Rebuild the Stables - +69❂ +138✭</summary>
+<ul><li>Location: the guild</li></ul>
+</ul><li>Must have 69 stables.</li>
+<li>Include: food and water for horsies.</li></ul>
+</details>
 
-☼ **Rebuild the Bonfire** - +69❂ +138✭ 
-
+<details>
+<summary>☼ Rebuild the Bonfire - +69❂ +138✭</summary>
+<ul><li>Location: the guild</li></ul>
+</ul><li>Must have x seats.</li>
+<li>Include: path to the bonfire.</li>
+<li>Include: a fire suppression system.</li></ul>
+</details>
 
 ## Personal Projects
 
