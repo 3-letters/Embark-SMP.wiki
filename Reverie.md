@@ -103,7 +103,7 @@ Shoots a righteous beam of light doing massive damage and reflecting off of wall
 <img width="623" height="726" alt="image4" src="https://github.com/user-attachments/assets/b0647e97-57b4-46f0-bf12-857f18bf1d55" />
 
 ## Passives
-* **Empathy** - x❂
+* **Empathy** - 6❂
 When crouching, reveals the health of whatever entity is being looked at.
 
 * **Trusted Rider** - x❂
@@ -119,16 +119,16 @@ Grants a short burst of speed when activated. Additionally grants the speed boos
 * **Bounce Bush** (MP 2) - x❂
 Grows a bouncy bush beneath you upon touching the ground, launching you. Can be chained for increasing height, or negating fall damage when crouching.
 
-* **Camouflage** (MP 5) - x❂
+* **Camouflage** (MP 5) - 30❂
 Grants true invisibility that hides armor, ending upon being damaged or damaging an entity. Melee attacks dealt while activated hit for 40% more damage.
 
-* **Healing Aura** (MP 4) - x❂
+* **Healing Aura** (MP 4) - 15❂
 Creates a radius of healing around you.
 
 * **Grow** (MP 2) - x❂
 Shoots a beam enlarging any entity hit by it, additionally increasing max health.
 
-* **Shrink** (MP 2) - x❂
+* **Shrink** (MP 2) - 45❂
 Shoots a beam shrinking any entity hit by it, additionally decreasing max health.
 
 * **Rodeo** (MP 3) - x❂
