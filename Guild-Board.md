@@ -17,14 +17,26 @@
 <li>1st: TBD 2nd: TBD 3rd: TBD</li></ul>
 </details>
 
-**Base Contest** - +10❂ +20✭ 
+<details>
+<summary>Parkour Contest - +10❂ +20✭</summary>
+<ul><li>Location: anywhere</li></ul>
+</ul><li>Deadline: TBD</li>
+<li>1st: TBD 2nd: TBD 3rd: TBD</li></ul>
+</details>
 
-**Parkour Contest** - +10❂ +20✭ 
+<details>
+<summary>Puzzle Contest - +10❂ +20✭</summary>
+<ul><li>Location: anywhere</li></ul>
+</ul><li>Deadline: TBD</li>
+<li>1st: TBD 2nd: TBD 3rd: TBD</li></ul>
+</details>
 
-**Puzzle Contest** - +10❂ +20✭ 
-
-**Name the Guild** - +10❂ +20✭ 
-
+<details>
+<summary>Name the Guild - +10❂ +20✭</summary>
+<ul><li>Location: anywhere</li></ul>
+</ul><li>Deadline: TBD</li>
+<li>1st: TBD 2nd: TBD 3rd: TBD</li></ul>
+</details>
 
 # Jobs
 
