@@ -59,6 +59,8 @@
 
 **Captain Badge** - Reach 7 days of playtime. +27❂ +54✭
 
+**Elder Badge** - Reach 30 days of playtime. +43❂ +86✭
+
 [MORE PLAYTIME BADGES LIKELY]
 
 **5 Badge** - Reach Guild Level 5 - +1 Team Slot
