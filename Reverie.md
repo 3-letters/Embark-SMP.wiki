@@ -1,5 +1,3 @@
-<img width="512" height="433" alt="image" src="https://github.com/user-attachments/assets/34fdd325-f53d-4973-9de6-14974064e041" />
-
 # Path of the **Lorekeeper**
 <img width="623" height="726" alt="image10" src="https://github.com/user-attachments/assets/2585c5ab-c769-4b8e-aef0-66ce45df1db7" />
 
