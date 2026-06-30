@@ -10,6 +10,13 @@
 
 # Contests
 
+<details>
+<summary>Base Contest - +10❂ +20✭</summary>
+<ul><li>Location: anywhere</li></ul>
+</ul><li>Deadline: TBD</li>
+<li>1st: TBD 2nd: TBD 3rd: TBD</li></ul>
+</details>
+
 **Base Contest** - +10❂ +20✭ 
 
 **Parkour Contest** - +10❂ +20✭ 
