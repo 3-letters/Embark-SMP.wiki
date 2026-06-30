@@ -11,4 +11,4 @@
 * Sneak punch
 
 ## Clear Runes
-* Recquires sponge
+* Requires sponge
