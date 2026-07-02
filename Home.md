@@ -1,3 +1,47 @@
 <img width="949" height="533" alt="embarkthumb" src="https://github.com/user-attachments/assets/9128352f-5bb2-439d-8d3b-43b59d7f8d66" />
 
 [**Embark SMP Discord**](https://discord.gg/vVb8WZTfGY)
+
+## Embark SMP modlist
+Advancements Fullscreen
+Advancements Search
+Ambient Environment
+Appleskin
+Borderless Fullscreen
+Bundles Beyond
+Crying Portals
+Dungeons and Taverns
+Gravestone
+Just Enough Items
+Just Player Heads
+Lamb Dynamic Lights
+Lootr
+Mod Menu
+Mouse Tweaks
+Nemos Upgrade Templates
+Quick Leaf Decay
+Shulker Box Tooltip
+Sodium
+Tiered Backpacks
+Vanilla Permissions
+Voicechat
+Zoomify
+
+Collective
+Fabric API
+Fabric Language Kotlin
+Fzzy Config
+Lithium
+Pneumonocore
+Yet Another Config LIb
+
+## Embark SMP datapack list
+More Mob Heads
+
+Enderman Griefing
+
+Player Stat Tracking
+
+Wandering Trader Miniblock
+
+Crafting+
