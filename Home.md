@@ -4,35 +4,62 @@
 
 ## Embark SMP modlist
 Advancements Fullscreen
+
 Advancements Search
+
 Ambient Environment
+
 Appleskin
+
 Borderless Fullscreen
+
 Bundles Beyond
+
 Crying Portals
+
 Dungeons and Taverns
+
 Gravestone
+
 Just Enough Items
+
 Just Player Heads
+
 Lamb Dynamic Lights
+
 Lootr
+
 Mod Menu
+
 Mouse Tweaks
+
 Nemos Upgrade Templates
+
 Quick Leaf Decay
+
 Shulker Box Tooltip
+
 Sodium
+
 Tiered Backpacks
+
 Vanilla Permissions
+
 Voicechat
+
 Zoomify
 
 Collective
 Fabric API
+
 Fabric Language Kotlin
+
 Fzzy Config
+
 Lithium
+
 Pneumonocore
+
 Yet Another Config LIb
 
 ## Embark SMP datapack list
