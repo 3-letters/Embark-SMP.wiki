@@ -104,7 +104,7 @@ Shoots a righteous beam of light that deals massive damage. The damage doubles a
 ***
 
 # Path of the **Sylvan**
-<img width="636" height="691" alt="image" src="https://github.com/user-attachments/assets/25e01197-b7df-4d8f-b75b-1b80947da91e" />
+<img width="616" height="691" alt="image" src="https://github.com/user-attachments/assets/a9ec8a2c-946e-411c-a872-2f4d1482678e" />
 
 ## Passives
 * **Empathy** - 6❂
