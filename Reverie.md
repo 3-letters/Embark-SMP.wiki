@@ -141,7 +141,7 @@ Ride the closest mob within 12 blocks.
 ***
 
 # Path of the **Starfarer**
-<img width="651" height="784" alt="image" src="https://github.com/user-attachments/assets/5f447837-c119-4dcf-8323-a585d8458b9c" />
+<img width="568" height="673" alt="image" src="https://github.com/user-attachments/assets/06291b2a-d7f1-4714-aa6e-627bd69561b3" />
 
 ## Passives
 * **Lighten I** - 6❂
