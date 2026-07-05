@@ -104,7 +104,7 @@ Shoots a righteous beam of light that deals massive damage. The damage doubles a
 ***
 
 # Path of the **Sylvan**
-<img width="623" height="726" alt="image4" src="https://github.com/user-attachments/assets/b0647e97-57b4-46f0-bf12-857f18bf1d55" />
+<img width="849" height="927" alt="image" src="https://github.com/user-attachments/assets/89ab05da-246c-4eb3-adc0-e6dab4de5cff" />
 
 ## Passives
 * **Empathy** - 6❂
@@ -141,7 +141,7 @@ Ride the closest mob within 12 blocks.
 ***
 
 # Path of the **Starfarer**
-<img width="623" height="726" alt="image7" src="https://github.com/user-attachments/assets/29ca6437-f7da-4f4b-b980-d7a530f781cf" />
+<img width="757" height="890" alt="image" src="https://github.com/user-attachments/assets/0976ae26-ed02-4a01-bf7f-035455acd28b" />
 
 ## Passives
 * **Lighten I** - 6❂
