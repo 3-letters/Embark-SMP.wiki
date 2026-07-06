@@ -66,12 +66,23 @@ Pneumonocore
 Yet Another Config LIb
 
 ## Embark SMP datapack list
-More Mob Heads
 
-Enderman Griefing
+Anti Enderman Grief
 
-Player Stat Tracking
+Cauldron Concrete
 
-Wandering Trader Miniblock
+Cauldron Mud
 
 Crafting+
+
+More Mob Heads
+
+Painting Picker
+
+Silence Mobs
+
+Universal Dying
+
+Track Raw Statistics
+
+Wandering Trader Miniblocks
