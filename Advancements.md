@@ -61,8 +61,6 @@
 
 **Elder Badge** - Reach 30 days of playtime. +43❂ +86✭
 
-[MORE PLAYTIME BADGES LIKELY]
-
 **5 Badge** - Reach Guild Level 5 - +1 Team Slot
 
 **20 Badge** - Reach Guild Level 20 - +1 Team Slot
