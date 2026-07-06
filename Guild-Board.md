@@ -13,29 +13,29 @@
 <details>
 <summary>Base Contest - +10❂ +20✭</summary>
 <ul><li>Location: anywhere</li></ul>
-</ul><li>Deadline: TBD</li>
-<li>1st: TBD 2nd: TBD 3rd: TBD</li></ul>
+</ul><li>Top 3 finishers get contest badges.</li>
+<li>1st: 25❂ 2nd: 15❂ 3rd: 10❂</li></ul>
 </details>
 
 <details>
 <summary>Parkour Contest - +10❂ +20✭</summary>
 <ul><li>Location: anywhere</li></ul>
-</ul><li>Deadline: TBD</li>
-<li>1st: TBD 2nd: TBD 3rd: TBD</li></ul>
+</ul><li>Top 3 finishers get contest badges.</li>
+<li>1st: 25❂ 2nd: 15❂ 3rd: 10❂</li></ul>
 </details>
 
 <details>
 <summary>Puzzle Contest - +10❂ +20✭</summary>
 <ul><li>Location: anywhere</li></ul>
-</ul><li>Deadline: TBD</li>
-<li>1st: TBD 2nd: TBD 3rd: TBD</li></ul>
+</ul><li>Top 3 finishers get contest badges.</li>
+<li>1st: 25❂ 2nd: 15❂ 3rd: 10❂</li></ul>
 </details>
 
 <details>
 <summary>Name the Guild - +10❂ +20✭</summary>
 <ul><li>Location: anywhere</li></ul>
-</ul><li>Deadline: TBD</li>
-<li>1st: TBD 2nd: TBD 3rd: TBD</li></ul>
+</ul><li>Top 3 finishers get contest badges.</li>
+<li>1st: 25❂ 2nd: 15❂ 3rd: 10❂</li></ul>
 </details>
 
 # Jobs
@@ -59,7 +59,7 @@
 </details>
 
 <details>
-<summary>☼ Mob Proof Spawn - +69❂ +138✭</summary>
+<summary>☼ Mob Proof Spawn - +32❂ +64✭</summary>
 <ul><li>Location: spawn</li></ul>
 </ul><li>Do not spam torches or other light sources.</li>
 <li>Must be structures like lamps near streets.</li>
@@ -83,7 +83,7 @@
 </details>
 
 <details>
-<summary>☼ Build a Graveyard - +48❂ +96✭</summary>
+<summary>☼ Build a Graveyard - +32❂ +64✭</summary>
 <ul><li>Location: outskirts of spawn</li></ul>
 </ul><li>Must be at least 32 by 32 blocks (2 by 2 chunks).</li>
 <li>Provide adequate space for each grave.</li>
@@ -171,7 +171,7 @@
 </details>
 
 <details>
-<summary>☼ Build a Dock - +69❂ +138✭</summary>
+<summary>☼ Build a Dock - +16❂ +32✭</summary>
 <ul><li>Location: spawn</li></ul>
 </ul><li>Must be at least 16 blocks long and 5 blocks wide.</li>
 <li>Must include a boathouse.</li>
@@ -179,7 +179,7 @@
 </details>
 
 <details>
-<summary>☼ Build a Ranch - +32❂ +64✭</summary>
+<summary>☼ Build a Ranch - +48❂ +96✭</summary>
 <ul><li>Location: at or near spawn</li></ul>
 </ul><li>Include: cows, sheep, & pigs.</li>
 <li>The animals should have ethical living conditions.</li>
@@ -195,6 +195,14 @@
 </details>  
 
 <details>
+<summary>☼ Build a Crop Farm - +24❂ +48✭</summary>
+<ul><li>Location: at or near spawn</li></ul>
+</ul><li>Include: wheat, potatoes, carrots, & sugar cane.</li>
+<li>Plant at least 80 of each crop.</li>
+<li>The build must be somewhat pretty.</li></ul>
+</details> 
+
+<details>
 <summary>☼ Build a Tavern - +24❂ +48✭</summary>
 <ul><li>Location: spawn</li></ul>
 </ul><li>Must be at least 16 by 16 blocks (2 by 2 chunks).</li>
@@ -202,17 +210,24 @@
 <li>Must include a taxi service for drunk patrons.</li></ul>
 </details>  
 
+<details>
+<summary>☼ Build a Stables - +16❂ +32✭</summary>
+<ul><li>Location: spawn (far from</li></ul>
+</ul><li>Must have 8 stables.</li>
+<li>Include: food and water for horsies.</li>
+</details>  
+
 ## Guild Infrastructure
 
 <details>
-<summary>☼ Rebuild the Lobby - +69❂ +138✭</summary>
+<summary>☼ Rebuild the Lobby - +4❂ +8✭</summary>
 <ul><li>Location: the guild</li></ul>
 </ul><li>Build a room for (placeholder) and the Guild Board.</li>
 <li>(placeholder) must have a desk.</li></ul>
 </details>
 
 <details>
-<summary>☼ Rebuild the Reverie- +69❂ +138✭</summary>
+<summary>☼ Rebuild the Reverie- +4❂ +8✭</summary>
 <ul><li>Location: the guild</li></ul>
 </ul><li>The Reverie must be outside.</li>
 <li>Must have sky access.</li>
@@ -220,61 +235,41 @@
 </details>
 
 <details>
-<summary>☼ Rebuild the Library - +69❂ +138✭</summary>
+<summary>☼ Rebuild the Library - +4❂ +8✭</summary>
 <ul><li>Location: the guild</li></ul>
 </ul><li>Must include a max enchanting setup.</li>
 <li>Include: chiseled bookshelves, lapis, and a grindstone.</li></ul>
 </details>
 
 <details>
-<summary>☼ Rebuild the Blacksmith - +69❂ +138✭</summary>
+<summary>☼ Rebuild the Blacksmith - +4❂ +8✭</summary>
 <ul><li>Location: the guild</li></ul>
 </ul><li>Add a forge into the room.</li>
 <li>Include: anvil, smithing table, and a grindstone.</li></ul>
 </details>
 
 <details>
-<summary>☼ Rebuild the Messhall- +69❂ +138✭</summary>
+<summary>☼ Rebuild the Messhall- +8❂ +16✭</summary>
 <ul><li>Location: the guild</li></ul>
 </ul><li>Must have x seats surrounding dining tables.</li>
 <li>Must include a kitchen.</li></ul>
 </details>
 
 <details>
-<summary>☼ Rebuild the Guildmaster Rooms- +69❂ +138✭</summary>
+<summary>☼ Rebuild the Guildmaster Rooms- +4❂ +8✭</summary>
 <ul><li>Location: the guild</li></ul>
 </ul><li>Build 3 offices for the guild masters.</li>
 <li>Each office should have a desk.</li></ul>
 </details>
 
 <details>
-<summary>☼ Rebuild the Map Room - +69❂ +138✭</summary>
+<summary>☼ Rebuild the Map Room - +6❂ +12✭</summary>
 <ul><li>Location: the guild</li></ul>
 </ul><li>Map out & display spawn with item frames.</li>
 <li>Include: cartography table.</li>
 <li>Must have a basement for archiving maps.</li></ul>
 </details>
 
-<details>
-<summary>☼ Rebuild the Meeting Hall - +69❂ +138✭</summary>
-<ul><li>Location: the guild</li></ul>
-</ul><li>Must have x seats surrounding a meeting table.</li></ul>
-</details>
-
-<details>
-<summary>☼ Rebuild the Stables - +69❂ +138✭</summary>
-<ul><li>Location: the guild</li></ul>
-</ul><li>Must have 69 stables.</li>
-<li>Include: food and water for horsies.</li></ul>
-</details>
-
-<details>
-<summary>☼ Rebuild the Bonfire - +69❂ +138✭</summary>
-<ul><li>Location: the guild</li></ul>
-</ul><li>Must have x seats.</li>
-<li>Include: path to the bonfire.</li>
-<li>Include: a fire suppression system.</li></ul>
-</details>
 
 ## Personal Projects
 
