@@ -11,6 +11,8 @@ Ambient Environment
 
 Appleskin
 
+Armor Statues
+
 Borderless Fullscreen
 
 Bundles Beyond
@@ -27,6 +29,8 @@ Just Player Heads
 
 Lamb Dynamic Lights
 
+Light Overlay
+
 Lootr
 
 Mod Menu
@@ -35,11 +39,17 @@ Mouse Tweaks
 
 Nemos Upgrade Templates
 
+Portfolio
+
 Quick Leaf Decay
+
+Right Click Harvest
 
 Shulker Box Tooltip
 
 Sodium
+
+Sound Physics Remastered
 
 Tiered Backpacks
 
@@ -57,9 +67,15 @@ Fabric API
 
 Fabric Language Kotlin
 
+Forge Config API Port
+
 Fzzy Config
 
+Jamlib
+
 Lithium
+
+Overlaylib
 
 Pneumonocore
 
