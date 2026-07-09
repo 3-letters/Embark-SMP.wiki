@@ -101,4 +101,4 @@ Universal Dying
 
 Track Raw Statistics
 
-Wandering Trader Miniblocks
+Wandering Trades
