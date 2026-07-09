@@ -20,7 +20,7 @@ _Player must be online._
 _Will delete the listing._
 
 ## For Every Single Member on the Server 🌐
-`/function ag:admin/reward/server {list:"guild_builds",id:0}`\
+`/function ag:admin/reward/server {list:"community",id:0}`\
 _Will delete the listing._
 ---
 ---
