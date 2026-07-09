@@ -8,19 +8,19 @@
 ---
 ---
 ## For Infinite Claims ♾
-`/function ag:admin/reward/player {player:"JoeSchmo",list:"community",id:0}`\
+`/function ag:admin/reward/player {player:"JoeSchmo",list:"community",id:0}`
 _Player must be online._
 
 ## For 1 Claim per Person 🧍
-`/function ag:admin/reward/once_per_player {player:"JoeSchmo",list:"community",id:0}`\
+`/function ag:admin/reward/once_per_player {player:"JoeSchmo",list:"community",id:0}`
 _Player must be online._
 
 ## For Everyone Signed Up for a Listing 🌎
-`/function ag:admin/reward/listing {list:"community",id:0}`\
+`/function ag:admin/reward/listing {list:"community",id:0}`
 _Will delete the listing._
 
 ## For Every Single Member on the Server 🌐
-`/function ag:admin/reward/server {list:"community",id:0}`\
+`/function ag:admin/reward/server {list:"community",id:0}`
 _Will delete the listing._
 ---
 ---
