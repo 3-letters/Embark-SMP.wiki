@@ -12,9 +12,9 @@
 `/function ag:admin/reward/once_per_player {player:"JoeSchmo",list:"community",id:0}`
 
 ## For Everyone Signed Up for a Listing 🌎
-`/function ag:admin/reward/listing {player:"JoeSchmo",list:"community",id:0}`
+`/function ag:admin/reward/listing {player:"JoeSchmo",list:"community",id:0}`\
 _Will delete the listing._
 
 ## For Every Single Member on the Server 🌐
-`/function ag:admin/reward/listing {player:"JoeSchmo",list:"community",id:0}`
+`/function ag:admin/reward/listing {player:"JoeSchmo",list:"community",id:0}`\
 _Will delete the listing._
