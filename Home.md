@@ -89,8 +89,6 @@ Cauldron Concrete
 
 Cauldron Mud
 
-Crafting+
-
 More Mob Heads
 
 Painting Picker
