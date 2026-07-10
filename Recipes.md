@@ -21,6 +21,6 @@
 * Resets the scale and gravity modifiers of a nearby mob.
 
 # Soul Anchor
-<img width="534" height="253" alt="image" src="https://github.com/user-attachments/assets/61887845-2695-4902-9447-3ecfb32e3e5b" />
+<img width="469" height="238" alt="image" src="https://github.com/user-attachments/assets/79a9b671-5d3f-4053-8927-7611d0b74562" />
 
 * Allows you to set your spawn **wherever** you use it.
