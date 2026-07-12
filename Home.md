@@ -100,3 +100,7 @@ Universal Dying
 Track Raw Statistics
 
 Wandering Trades
+
+## Custom Triggers
+
+`/trigger request night`
