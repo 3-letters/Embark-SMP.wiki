@@ -7,7 +7,7 @@
 
 **Merchant Badge** - Visit every type of vanilla village. +16❂ +32✭
 
-**Trailblazer Badge** - Visit every biome. +48❂ +144✭
+**Trailblazer Badge** - Visit every biome. +48❂ +96✭
 
 **Foresight Badge** - Kill an Elder Guardian. +10❂ +20✭
 
