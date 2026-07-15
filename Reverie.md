@@ -2,7 +2,7 @@
 <img width="623" height="726" alt="image10" src="https://github.com/user-attachments/assets/2585c5ab-c769-4b8e-aef0-66ce45df1db7" />
 
 ## Passives
-* **Eidetic** _(I-V)_ - 15❂ (Each level doubles the cost)
+* **Eidetic** _(I-V)_ - 5❂ (Each level doubles the cost)
 +1 Memory Point
 
 * **Quick Think I** - 4❂
