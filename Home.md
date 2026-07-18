@@ -103,4 +103,4 @@ Wandering Trades
 
 ## Custom Triggers
 
-`/trigger request night`
+`/trigger request_night`
