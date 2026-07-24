@@ -9,5 +9,7 @@
 * Fixed advancement typos.
 * Fixed "1 claim per person" jobs.
 * Fixed a player motion bug where using Gust would reset your grounded tag.
+* Fixed an accuracy issue with Excavator.
 * Fixed a bug where players with numbers in their name would be unable to award mail for their teammates.
+* Fixed a bug where listing rewards would repeatedly award players the last rewarded server reward.
 * Godlike players have a special sound that plays when they join.
