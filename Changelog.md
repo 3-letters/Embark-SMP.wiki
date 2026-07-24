@@ -2,7 +2,7 @@
 * Server Release
 
 **1.0.1** - _7/24/26_
-* Added a new secret badge.
+* Added a new exclusive badge.
 * Added the ability to smelt raw ore blocks.
 * Nerfed Smelter's Touch cost.
 * Fixed a playsound for completing a job not playing.
