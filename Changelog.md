@@ -1,7 +1,7 @@
-**1.0.0** _7/10/26_
+**1.0.0** - _7/10/26_
 * Server Release
 
-**1.0.1** _7/23/26_
+**1.0.1** - _7/23/26_
 * Added a new secret badge
 * Added the ability to smelt raw ore blocks
 * Nerfed Smelter's Touch cost
