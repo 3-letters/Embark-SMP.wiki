@@ -34,7 +34,7 @@ _> oc: The outer color of the badge._\
 _> ic: The inner color of the badge._\
 _> sym: The actual emoji._\
 _> name: What the badge is listed as in the Guild Journal._
-3. `function ag:admin/create_listing {list:"personal",title:"Name of Challenge",claim:4,reward:2,loc:"Actual Coordinates",rq1:"placeholder",rq2:"placeholder",rq3:"placeholder"}`
+3. `function ag:admin/create_listing {list:"challenges",title:"Name of Challenge",claim:4,reward:2,loc:"Actual Coordinates",rq1:"placeholder",rq2:"placeholder",rq3:"placeholder"}`
 
 ---
 ---
