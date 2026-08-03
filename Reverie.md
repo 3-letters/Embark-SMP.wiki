@@ -42,7 +42,7 @@ Fires a hypersonic blast that also reflects off of walls. Deals more damage to a
 * **Tunneler** - 4❂
 Mine blocks 25% faster while below Y = 64.
 
-* **Smelting Touch** - 40❂
+* **Smelting Touch** - 30❂
 Automatically smelts iron, gold and copper ore when mined.
 
 * **Sheer Pressure** - 15❂
