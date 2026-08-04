@@ -19,7 +19,7 @@ Bundles Beyond
 
 Crying Portals
 
-Dungeons and Taverns
+[Dungeons and Taverns](https://modrinth.com/datapack/dungeons-and-taverns)
 
 Gravestone
 
@@ -39,7 +39,7 @@ Mouse Tweaks
 
 Nemos Upgrade Templates
 
-Portfolio
+[Portfolio](https://modrinth.com/datapack/portfolio)
 
 Quick Leaf Decay
 
